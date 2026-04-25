@@ -29,12 +29,12 @@ Para visualizar o projeto localmente, basta seguir os passos abaixo:
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/Thiagohealthdev/FonoJael.git
+   git clone https://github.com/Thiagohealthdev/projeto1-fono-2601.git
    ```
 
 2. **Acesse a pasta do projeto:**
    ```bash
-   cd FonoJael
+   cd projeto1-fono-2601
    ```
 
 3. **Abra o arquivo `index.html`:**

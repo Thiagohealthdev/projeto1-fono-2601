@@ -1,5 +1,34 @@
-.agents/
-.gemini/
+# Dependências
 node_modules/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de Sistema
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+.agents/
+.gemini/
+
+# Variáveis de Ambiente
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env.example
+
+# Build e Temporários
+dist/
+build/
+.cache/
+temp/
+tmp/
